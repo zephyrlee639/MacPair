@@ -1,0 +1,73 @@
+[0/1] Planning build
+Building for debugging...
+[0/11] Write sources
+[4/11] Write swift-version--58304C5D6DBC2206.txt
+[6/13] Compiling PairCore Device.swift
+[7/13] Emitting module PairCore
+[8/17] Compiling MacPairAgent JobRunner.swift
+[9/17] Emitting module MacPairAgent
+[10/21] Compiling PairCoreTests CoreTests.swift
+[11/21] Emitting module PairCoreTests
+[11/22] Write Objects.LinkFileList
+[13/22] Linking MacPairAgent
+[14/22] Linking MacPairPackageTests
+[15/22] Applying MacPairAgent
+[17/22] Compiling MacPair FleetStore.swift
+[18/22] Compiling MacPair FleetView.swift
+[19/22] Emitting module MacPair
+[20/24] Compiling MacPair JobStore.swift
+[21/24] Compiling MacPair MacPairApp.swift
+[21/24] Write Objects.LinkFileList
+[22/24] Linking MacPair
+[23/24] Applying MacPair
+Build complete! (4.86s)
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+Test Suite 'All tests' started at 2026-12-12 23:51:52.120.
+Test Suite 'MacPairPackageTests.xctest' started at 2026-12-12 23:51:52.121.
+Test Suite 'CoreTests' started at 2026-12-12 23:51:52.121.
+Test Case '-[PairCoreTests.CoreTests testAddressValidation]' started.
+Test Case '-[PairCoreTests.CoreTests testAddressValidation]' passed (0.002 seconds).
+Test Case '-[PairCoreTests.CoreTests testBounds]' started.
+Test Case '-[PairCoreTests.CoreTests testBounds]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testConfigRoundtripNoSecrets]' started.
+Test Case '-[PairCoreTests.CoreTests testConfigRoundtripNoSecrets]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testCycleRejected]' started.
+Test Case '-[PairCoreTests.CoreTests testCycleRejected]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testDuplicateIDRejected]' started.
+Test Case '-[PairCoreTests.CoreTests testDuplicateIDRejected]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testGenericDeviceFamiliesAccepted]' started.
+Test Case '-[PairCoreTests.CoreTests testGenericDeviceFamiliesAccepted]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testLargeOutputDoesNotDeadlock]' started.
+Test Case '-[PairCoreTests.CoreTests testLargeOutputDoesNotDeadlock]' passed (0.190 seconds).
+Test Case '-[PairCoreTests.CoreTests testMissingAndDisabledParentRejected]' started.
+Test Case '-[PairCoreTests.CoreTests testMissingAndDisabledParentRejected]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testMissingExecutableDoesNotDeadlock]' started.
+Test Case '-[PairCoreTests.CoreTests testMissingExecutableDoesNotDeadlock]' passed (0.002 seconds).
+Test Case '-[PairCoreTests.CoreTests testMultihopOrder]' started.
+Test Case '-[PairCoreTests.CoreTests testMultihopOrder]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testNDevices]' started.
+Test Case '-[PairCoreTests.CoreTests testNDevices]' passed (0.005 seconds).
+Test Case '-[PairCoreTests.CoreTests testRunnerCancellation]' started.
+Test Case '-[PairCoreTests.CoreTests testRunnerCancellation]' passed (0.179 seconds).
+Test Case '-[PairCoreTests.CoreTests testRunnerCapturesBothPipes]' started.
+Test Case '-[PairCoreTests.CoreTests testRunnerCapturesBothPipes]' passed (0.194 seconds).
+Test Case '-[PairCoreTests.CoreTests testRunnerTimeout]' started.
+Test Case '-[PairCoreTests.CoreTests testRunnerTimeout]' passed (0.493 seconds).
+Test Case '-[PairCoreTests.CoreTests testShellQuoteRoundtrip]' started.
+Test Case '-[PairCoreTests.CoreTests testShellQuoteRoundtrip]' passed (0.135 seconds).
+Test Case '-[PairCoreTests.CoreTests testSSHStrictTrustAndNoAgentForwarding]' started.
+Test Case '-[PairCoreTests.CoreTests testSSHStrictTrustAndNoAgentForwarding]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testUnknownVersionRejected]' started.
+Test Case '-[PairCoreTests.CoreTests testUnknownVersionRejected]' passed (0.000 seconds).
+Test Case '-[PairCoreTests.CoreTests testUserValidation]' started.
+Test Case '-[PairCoreTests.CoreTests testUserValidation]' passed (0.000 seconds).
+Test Suite 'CoreTests' passed at 2026-12-12 23:51:53.325.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 1.202 (1.204) seconds
+Test Suite 'MacPairPackageTests.xctest' passed at 2026-12-12 23:51:53.325.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 1.202 (1.204) seconds
+Test Suite 'All tests' passed at 2026-12-12 23:51:53.325.
+	 Executed 18 tests, with 0 failures (0 unexpected) in 1.202 (1.205) seconds
+◇ Test run started.
+↳ Testing Library Version: 2084
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

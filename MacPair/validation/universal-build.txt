@@ -1,0 +1,26 @@
+[0/1] Planning build
+Building for production...
+[0/4] Write sources
+[1/4] Write swift-version--58304C5D6DBC2206.txt
+[3/4] Compiling MacPair Design.swift
+[3/5] Write Objects.LinkFileList
+[4/5] Linking MacPair
+Build complete! (6.45s)
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+[0/1] Planning build
+Building for production...
+[0/4] Write sources
+[1/4] Write swift-version--58304C5D6DBC2206.txt
+[3/4] Compiling MacPair Design.swift
+[3/5] Write Objects.LinkFileList
+[4/5] Linking MacPair
+Build complete! (5.51s)
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+warning: '--build-system native' has been deprecated and will be removed in a future release; please report an issue at https://github.com/swiftlang/swift-package-manager/issues if you are unable to adopt the default build system.
+/Users/zephyrlee/Downloads/Cooperate M3M4/MacPair/dist/MacPair.app/Contents/Resources/MacPairAgent: replacing existing signature
+/Users/zephyrlee/Downloads/Cooperate M3M4/MacPair/dist/MacPair.app: replacing existing signature
+
+Built: /Users/zephyrlee/Downloads/Cooperate M3M4/MacPair/dist/MacPair.app
