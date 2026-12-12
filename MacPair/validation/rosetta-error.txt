@@ -1,1 +1,0 @@
-arch: posix_spawnp: dist/MacPair.app/Contents/Resources/MacPairAgent: Bad CPU type in executable
